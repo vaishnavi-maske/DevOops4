@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Wittgenstein:ital,wght@0,400..900;1,400..900&display=swap');
+
+body {
+    font-family: "Wittgenstein", serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 10vh);
+}
+a {
+    text-decoration: none;
+    color: #002c49;
+}
+table {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin: 18px;
+    width: 300px;
+    border-radius: 10px;
+    background: #9cd7ff;
+}
+tr, td {
+    padding: 4px;
+}
+
+input {
+    margin: 2px;
+    padding: 6px;
+    border-radius: 10px;
+    border: 0;
+}
+input[type=button] {
+    cursor: pointer;
+    background: #002c49;
+    color: #9cd7ff;
+    padding: 8px;
+    width: 100px;
+}
+h1 {
+    color: #002c49;
+}

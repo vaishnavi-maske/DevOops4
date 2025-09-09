@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Wittgenstein:ital,wght@0,400..900;1,400..900&display=swap');
+
+body {
+    font-family: "Wittgenstein", serif;
+}
+h1 {
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    background: #002c49;
+    color: #9cd7ff;
+    padding: 8px;
+    border-radius: 10px;
+    width: 100px;
+}
+input {
+    margin: 2px;
+    padding: 6px;
+    border-radius: 10px;
+    border: 0;
+}
+nav {
+    padding: 18px;
+    margin: 18px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    background: #9cd7ff;
+    border-radius: 10px;
+}
+.home-container {
+    margin: 18px;
+    padding: 18px;
+}
+.home-container img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+  
+}
+.home-container h2 {
+    text-align: center;
+}
+
+.books-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 18px;
+    justify-content: center;
+}
+
+.book-card {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    text-align: center;
+    background: #ebebeb;
+    border-radius: 10px;
+    padding: 8px;
+    margin: 18px;
+}
+
+.book-card img {
+    width: 200px;
+}
+
+table {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin: 18px;
+    width: 300px;
+    border-radius: 10px;
+    background: #9cd7ff;
+}
+tr, td {
+    padding: 4px;
+}
+
+button {
+    cursor: pointer;
+    border: 0;
+    background: #9cd7ff;
+    border-radius: 10px;
+    margin: 4px;
+    padding: 8px;
+}
+
+
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/vaishnavi-maske/DevOops4.git
+git push -u origin main

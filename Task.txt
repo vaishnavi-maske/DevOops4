@@ -1,0 +1,5 @@
+1. Design following static web pages required for online book store website
+
+Home page
+Login page
+SignUp/Registraion page
