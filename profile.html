@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="profile-container">
+        <h1>User Profile</h1>
+
+        <form id="profileForm">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" placeholder="Enter your address"></textarea><br><br>
+
+            <label for="photo">Profile Photo:</label><br>
+            <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+
+            <label for="idDoc">Upload ID Document:</label><br>
+            <input type="file" id="idDoc" name="idDoc" accept=".pdf,.jpg,.png"><br><br>
+
+            <button type="submit">Save Profile</button>
+        </form>
+
+        <h2>Profile Preview:</h2>
+        <div id="profilePreview">
+            <p><strong>Name:</strong> <span id="previewName"></span></p>
+            <p><strong>Address:</strong> <span id="previewAddress"></span></p>
+            <p><strong>Photo:</strong></p>
+            <img id="previewPhoto" src="#" alt="Profile Photo" style="max-width: 150px; display: none;">
+            <p><strong>ID Document:</strong> <span id="previewIdDoc"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
