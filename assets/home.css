@@ -90,4 +90,12 @@ button {
     padding: 8px;
 }
 
+button {
+    cursor: pointer;
+    border: 0;
+    background: #9cd7ff;
+    border-radius: 10px;
+    margin: 4px;
+    padding: 8px;
+}
 
